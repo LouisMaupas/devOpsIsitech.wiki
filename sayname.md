@@ -1,5 +1,3 @@
-# saymyname
-
 saymyname <nom>
 
 Cette commande salue l'utilisateur.
