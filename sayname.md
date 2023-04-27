@@ -4,7 +4,5 @@ Cette commande salue l'utilisateur.
 
 
 ## Exemple
-saymyname Jhon
-retourne
-
-Hello Jhon !
+`saymyname Jhon`  
+_> _Hello Jhon !_
