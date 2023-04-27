@@ -2,7 +2,7 @@
 
 ## Liste des Commandes :
 - `help`
-- [`saymyname [name]`](https://github.com/LouisMaupas/devOpsIsitech/wiki/sayname)
+- [`saymyname [nom]`](https://github.com/LouisMaupas/devOpsIsitech/wiki/sayname)
 - `lightmode`
 - `darkmode`
 - `ping`
