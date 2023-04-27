@@ -5,5 +5,8 @@
 - `lightmode`
 - `darkmode`
 - `ping`
-- `music`
+- `music play`
 - `music stop`
+
+## Liste des Easter Eggs:
+- `matrix`
