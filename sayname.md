@@ -1,11 +1,11 @@
-sayname# 
+saymyname# 
 
-sayname <nom>
+saymyname <nom>
 
 Cette commande salue l'utilisateur.
 Par exemple :
 
-sayname Jhon
+saymyname Jhon
 retourne
 
 Hello Jhon !
