@@ -2,6 +2,6 @@ Welcome to the devOpsIsitech wiki!
 
 Commands list :
 * help
-* saymyname
+* [sayname](https://github.com/LouisMaupas/devOpsIsitech/wiki/sayname)
 * lightmode
 * darmode
