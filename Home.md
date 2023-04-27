@@ -1,6 +1,6 @@
 Welcome to the devOpsIsitech wiki!
 
-Commands list :
+# Commands list :
 * help
 * [saymyname](https://github.com/LouisMaupas/devOpsIsitech/wiki/saymyname)
 * lightmode
