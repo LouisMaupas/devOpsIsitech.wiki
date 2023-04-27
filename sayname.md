@@ -1,6 +1,6 @@
 saymyname {nom}
 
-Cette commande salue l'utilisateur.
+Cette commande salue l'utilisateur.  
 Par exemple :
 
 saymyname Jhon
