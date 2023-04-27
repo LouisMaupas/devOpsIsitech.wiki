@@ -1,4 +1,4 @@
-saymyname <nom>
+saymyname {nom}
 
 Cette commande salue l'utilisateur.
 Par exemple :
