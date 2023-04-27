@@ -1,7 +1,10 @@
-Welcome to the devOpsIsitech wiki!
+# Bienvenue sur le Wiki de devOpsIsitech
 
-# Commands list :
-* help
-* [saymyname](https://github.com/LouisMaupas/devOpsIsitech/wiki/sayname)
-* lightmode
-* darmode
+## Liste des Commandes :
+- `help`
+- [`saymyname [name]`](https://github.com/LouisMaupas/devOpsIsitech/wiki/sayname)
+- `lightmode`
+- `darkmode`
+- `ping`
+- `music`
+- `music stop`
